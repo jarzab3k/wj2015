@@ -916,3 +916,16 @@ body.women.bright div.bidding:not(.relay) {
 ol, ul {
 	margin: 0px;
 }
+/* telefon: treść odzywki zawija się pod nazwą odzywki, zamiast tworzyć wąską kolumnę */
+@media (max-width: 700px) {
+	.bidding.our_call, .bidding.their_call {
+		display: block;
+	}
+	.bidding.our_call > .call, .bidding.their_call > .call,
+	.bidding.our_call > .meaning, .bidding.their_call > .meaning {
+		display: inline;
+	}
+	.bidding.our_call > .call, .bidding.their_call > .call {
+		text-wrap: wrap;
+	}
+}
