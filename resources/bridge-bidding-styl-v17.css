@@ -916,6 +916,7 @@ body.women.bright div.bidding:not(.relay) {
 ol, ul {
 	margin: 0px;
 }
+
 /* telefon: treść odzywki zawija się pod nazwą odzywki, zamiast tworzyć wąską kolumnę */
 @media (max-width: 700px) {
 	.bidding.our_call, .bidding.their_call {
