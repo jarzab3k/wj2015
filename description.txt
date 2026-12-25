@@ -1189,31 +1189,217 @@ end
 4d blokujące 8+!d (4-3-2-2)
 
 {licytacja po interwencji przeciwnika}
-	@zasady obowiązują w całym systemie po każdej kontrze lub wejściu przeciwnika (przy otwarciach i sekwencjach nie opisujemy osobnych odpowiedzi na wejścia)
-	{zasada ogólna} nowy kolor odpowiadającego forsuje na jedno okrążenie; gdy licytacja jest forsująca do dogranej, pas jest forsujący; kontra = chęć gry z kontrą
-	{zasada siły} odpowiadamy pozytywnie od 7 PC, z 0-6 pasujemy (wyjątek: bloki)
-	{zasada 10+} siłę 10+ pokazujemy jedną odzywką: po kontrze rekontrą, po wejściu cue bidem (z fitem) lub nowym kolorem na wysokości 2
-	{zasada fitu} fit w sile inwitu i więcej pokazujemy sztucznie: po kontrze 2nt (Truscott), po wejściu kolorem cue bid, po wejściu 1BA (nie ma koloru do cue bidu) 2BA
-	{zasada skoków} skoki są blokami 0-6: skok w kolor partnera 4+, skok w nowy kolor 6+
-	{zasada podniesienia} proste podniesienie koloru partnera 7-9 z fitem
-	{zasada trzech kart} po 1x–1y otwierający pokazuje 3 karty w kolorze partnera: po kontrze rekontrą, po wejściu kontrą (kontra fitowa); podniesienie koloru partnera obiecuje wtedy 4 karty
-	{zasada kontry negatywnej} na wysokości 1: 7+, na 2: 8+, na 3: 10+ (do 3!s włącznie); kontra jest negatywna tylko wtedy, gdy przeciwnik wszedł naturalnie, a my nie mamy jeszcze uzgodnionego koloru ani ograniczonej ręki; zwykle obiecuje niezgłoszony starszy
-	{zasada kontry karnej} kontra jest karna, gdy: kolor jest uzgodniony, któreś z nas pokazało BA lub ograniczyło rękę (np. powtórzenie koloru, podniesienie, otwarcie blokujące), partner spasował, wcześniejsza nasza kontra/rekontra była karna, albo wejście jest na wysokości 4 lub wyżej (tu kontra = „mam więcej, niż pokazałem”, partner z układem może zdjąć)
-	{zasada kontry na wejście sztuczne} kontra = 10+, chęć karania co najmniej jednego koloru przeciwnika; każda dalsza nasza kontra karna; kolor zalicytowany przez przeciwnika sztucznie jest dla nas naturalny
-	{zasada wistowa} kontra sztucznej odzywki przeciwnika w dalszej licytacji (ich cue bid, transfer, pytanie, odpowiedź na pytanie) = wistowa, dobry kolor
-	{zasada wysokości} im wyżej wejście, tym mniej sztuczności: na 1 licytujemy prawie jak bez wejścia; na 2 nowy kolor 10+; na 3 nowy kolor 10+ forsujący, kontra negatywna 10+; od 4 wzwyż licytujemy naturalnie, kontra karna/punktowa, 4BA z fitem = pytanie o asy w kolor partnera
-	{zasada BA} po wejściu kolorem BA jest naturalne i obiecuje zatrzymanie w kolorze wejścia, bez fitu: 1BA 7-10, 2BA 11-12 inwit, 3BA do gry (po wejściu 1BA nasze 2BA jest sztuczne – patrz zasada fitu)
-	{zasada cue bidu} cue bid w kolor naturalnego wejścia = 10+ z fitem (3+ w starszym, 4+ w młodszym), co najmniej inwit; nikt nie pasuje poniżej 3 w kolor otwarcia (3 w kolor otwarcia = minimum, nowy kolor = próba dogranej, 3BA = zatrzymanie); bez koloru do uzgodnienia (np. po 1!c, po 1BA) cue bid = GF, pytanie o zatrzymanie lub starszą czwórkę; po wejściu pokazującym dwa znane kolory: cue bid niższego = fit w kolorze partnera inwit+, cue bid wyższego = 10+, 5+ w czwartym kolorze, forsujący
-	{zasada lew} w walce o częściówkę z fitem licytujemy do wysokości równej łącznej liczbie atutów (8 atutów – poziom 2, 9 – poziom 3, 10 – poziom 4); z fitem i słabą ręką blokujemy według tej zasady
-	{zasada pasu pułapkowego} z długimi atutami przeciwnika pasujemy; otwierający z krótkością w kolorze wejścia wznawia kontrą, partner z atutami przeciwnika pasuje na karną
-	{zasada pasu forsującego} gdy jesteśmy w strefie GF, a przeciwnik wchodzi: pas = ręka ofensywna, zachęca partnera do dalszej licytacji; kontra = ręka obronna, sugestia gry z kontrą; odzywka bezpośrednio = brak zainteresowania kontrą
-	{zasada po uzgodnieniu koloru} 3 w nasz kolor = konkurencyjnie (nie inwit); nowy kolor = próba dogranej; kontra = próba dogranej, gdy przeciwnik wszedł bezpośrednio pod 3 w nasz kolor i nie ma miejsca na inną próbę (kontra maksymalna), w pozostałych przypadkach karna
-	{zasada sztucznych odzywek} gdy przeciwnik wchodzi nad naszą sztuczną odzywkę (Stayman, transfer, relay, pytanie, checkback, odwrotka), odpowiedzi systemowe zostają bez zmian, jeśli są możliwe; pas = brak sensownej odzywki; kontra karna; gdy kontruje naszą sztuczną odzywkę lub otwarcie: odzywka systemowa jak bez kontry; pas = bez trzymania w skontrowanym kolorze (po transferze: bez fitu; po multi: chęć gry w skontrowane !d); rekontra = trzymanie w skontrowanym kolorze lub „to mój kolor”, propozycja gry (po multi: pokaż swój kolor)
-	{po kontrze na nasze otwarcie 1 w kolor} pas 0-6 bez fitu; rekontra 10+, zwykle bez fitu (dalsze kontry karne); nowy kolor na 1 7+ forsujący; 1BA 7-9 bez fitu; nowy kolor na 2 7-9, 5+, nieforsujący; 2BA Truscott; podniesienie i skoki wg zasad wyżej
-	{po wejściu na nasze 1BA} do 7 PC licytujemy do gry, z 8-9 inwitujemy kontrą (na wejście sztuczne: kontra karna na co najmniej jeden kolor), z 10+ forsujemy do dogranej: nowy kolor na 2 = do gry; 2BA = transfer na młodszy, do gry; nowy kolor na 3 = GF; cue bid = GF, pytanie o starszą czwórkę lub zatrzymanie; 3BA do gry z zatrzymaniem; 4!d/4!h transfery na starsze; po kontrze na 1BA system jak bez kontry, rekontra 8+
-	{po wejściu na nasze 2!c} nowy kolor na wysokości 2 nieforsujący, na 3 forsujący; kontra negatywna; po kontrze rekontra = relay (co najmniej inwit), pozostałe jak bez kontry
-	{po wejściu na nasze 2!d/2!h/2!s/2BA} nowy kolor „do koloru” (pasuj, jeśli masz ten kolor, popraw, jeśli nie masz); kontra karna; po kontrze licytujemy jak bez kontry
-	{po wejściu na nasze 3 w kolor i wyżej} kontra karna; po kontrze licytujemy jak bez kontry
+	{otwarcie 1!d / 1!h / 1!s}
+		{po kontrze na 1!d}
+			{– rekontra} 10+, nic nie mówi o ficie !d
+				{– potem nowy kolor odpowiadającego} forsuje na jedno okrążenie
+				{– potem kolor partnera} pokazuje fit
+				{– otwierający przed partnerem, poniżej 2 w kolor otwarcia} dół otwarcia
+				{– otwierający przed partnerem, powyżej 2 w kolor otwarcia} nadwyżka
+			{– 1!h / 1!s / 2!c} naturalne, nieforsujące
+			{– 2!d} słabe podniesienie, fit 3 karty
+			{– skok w nowy kolor} blok
+			{– pozostałe odzywki} jak bez kontry
+		{po kontrze na 1!h / 1!s}
+			{– rekontra} 10+
+				{– potem nowy kolor odpowiadającego} forsuje na jedno okrążenie
+				{– potem kolor partnera} pokazuje fit
+				{– otwierający przed partnerem, poniżej 2 w kolor otwarcia} dół otwarcia
+				{– otwierający przed partnerem, powyżej 2 w kolor otwarcia} nadwyżka
+			{– 1BA} 7-11, bilansowe podniesienie na 2 (z fitem)
+			{– 1!s po 1!h} naturalne, nieforsujące
+			{– nowy kolor na 2 bez skoku} naturalny, nieforsujący
+			{– podniesienie na 2} 0-6 z fitem
+			{– skok w nowy kolor} naturalny, blok
+			{– pozostałe odzywki} jak bez kontry (2BA inwit z fitem, 3 w kolor partnera blok)
+		{po wejściu kolorem na 1!d}
+			{– kontra} negatywna do 4!d, bez fitu: po 1!h dokładnie 4 piki, po 1!s 4 kiery, po wejściu wyżej czwórka w niezgłoszonym starszym
+				{– potem nowy kolor} 11+, 5+, forsuje na jedno okrążenie (silna ręka na słabej piątce)
+			{– nowy kolor na 1} naturalny, forsujący (po wejściu 1!h: 1!s = 5+, z czwórką kontra)
+			{– 1BA} naturalne, zatrzymanie
+			{– nowy kolor na 2} naturalny, nieforsujący
+			{– 2!d} naturalne, nieforsujące
+			{– 2BA} naturalne, inwit
+			{– nowy kolor na 3} naturalny, forsujący
+			{– 3!d ze skokiem} blok
+			{– kolor przeciwnika} pytanie o zatrzymanie
+			{– kolor przeciwnika ze skokiem} chęć gry 3BA z ręki partnera, np. K32, A32, D32 w kolorze przeciwnika
+		{po wejściu kolorem na 1!h / 1!s}
+			{– kontra} negatywna do 4!d, bez fitu: czwórka w drugim starszym albo inwit do 3BA; po 1!h – 1!s: oba młodsze albo inwit do 3BA
+				{– potem nowy kolor} 11+, 5+, forsuje na jedno okrążenie (silna ręka na słabej piątce)
+				{– potem 2BA} naturalne, inwit do 3BA
+			{– 1!s po 1!h} naturalne, forsujące
+			{– 1BA} 7-10, zatrzymanie, bez fitu
+			{– nowy kolor na 2} naturalny, nieforsujący
+			{– podniesienie na 2} 7-10 z fitem
+			{– 2BA} fit, GF
+			{– nowy kolor na 3} naturalny, forsujący (także ze skokiem)
+			{– kolor przeciwnika} fit, inwit do dogranej
+				{– 3 w kolor otwarcia} minimum
+				{– 3BA} przyjęcie inwitu, propozycja gry w 3BA
+				{– 4 w kolor otwarcia} przyjęcie inwitu
+			{– kolor przeciwnika ze skokiem} chęć gry 3BA z ręki partnera, np. K32, A32, D32 w kolorze przeciwnika
+			{– skok w kolor partnera} blok z fitem
+		{po wejściu 1BA}
+			{– pas} 0-9, bez fitu i bez koloru do gry
+			{– kontra} karna, 10+; dalsze nasze kontry karne
+			{– nowy kolor na 2} do 9, 5+, nieforsujący
+			{– nowy kolor na 3 ze skokiem} 5+, inwit
+			{– podniesienie na 2} do 9 z fitem
+			{– 2BA} sztuczne: fit, inwit lub więcej
+			{– skok w kolor partnera} blok, fit 4+
+		{po wejściu sztucznym (np. dwukolorowym)}
+			{– kontra} 10+, chęć karania co najmniej jednego koloru przeciwnika; dalsze nasze kontry karne
+			{– podniesienie} 7-10 z fitem
+			{– nowy kolor bez skoku} 5+, nieforsujący
+			{– cue bid niższego koloru} fit w kolorze partnera, inwit lub więcej (gdy znamy oba kolory przeciwnika)
+			{– cue bid wyższego koloru} 10+, 5+ w czwartym kolorze, forsujący (gdy znamy oba kolory przeciwnika)
+	{otwarcie 1!c}
+		{po kontrze}
+			{– pas} siła negatu, nic nie mówi o treflach (otwierający nie powinien zostawić 1!c z kontrą)
+			{– rekontra} 10+, układ równy, 3+!c, chęć karania
+			{– 1!d} naturalne kara, nieforsujące
+			{– 1!h / 1!s} naturalne, forsujące
+			{– 2!c / 2!d} 7-11, 5+ w kolorze
+			{– 1BA, 2!h, 2!s} dokładnie jak bez kontry
+			{– pozostałe odzywki} jak bez kontry
+		{po wejściu kolorem}
+			{– kontra po 1!d} obie starsze czwórki
+			{– kontra po 1!h} negatywna, dokładnie 4 piki
+			{– kontra po 1!s} 4 kiery
+			{– kontra po wejściu wyżej} negatywna do 4!d, czwórka w niezgłoszonym starszym
+			{– po każdej z tych kontr nowy kolor} 11+, 5+, forsuje na jedno okrążenie (silna ręka na słabej piątce)
+			{– nowy kolor na 1} naturalny, forsujący (po wejściu 1!h: 1!s = 5+, z czwórką kontra)
+			{– nowy kolor na 2, także 2!c} naturalny, nieforsujący
+			{– nowy kolor na 3, także 3!c} naturalny, forsujący
+			{– 1BA} naturalne, zatrzymanie
+			{– 2BA} naturalne, inwit
+			{– kolor przeciwnika} GF, pytanie o zatrzymanie
+			{– kolor przeciwnika ze skokiem} chęć gry 3BA z ręki partnera, np. K32, A32, D32 w kolorze przeciwnika
+		{po wejściu 1BA}
+			{– pas} 0-9, bez koloru do gry
+			{– kontra} karna, 10+; dalsze nasze kontry karne
+			{– kolor na 2, także 2!c} do 9, 5+, nieforsujący
+			{– kolor na 3} 5+, inwit
+		{po wejściu sztucznym}
+			{– kontra} 10+, chęć karania co najmniej jednego koloru przeciwnika; dalsze nasze kontry karne
+			{– nowy kolor na 2} 5+, nieforsujący
+			{– kolor przeciwnika} GF, pytanie o zatrzymanie
+	{otwarcie 1BA}
+		{po kontrze}
+			{– rekontra} chęć złapania przeciwnika na wpadkę (8+); po niej nasz pas jest forsujący
+			{– pozostałe odzywki} jak bez kontry (Stayman, transfery)
+		{po wejściu na wysokości 2}
+			{– kontra na wejście naturalne} negatywna, siła na częściówkę
+			{– kontra na wejście sztuczne} pokazuje siłę, forsuje na jedno okrążenie
+			{– nowy kolor na 2} naturalny, nieforsujący
+			{– 2BA (Lebensohl)} partner musi zalicytować 3!c
+				{– potem pas} do gry w trefle
+				{– potem swój kolor} nieforsujący
+				{– potem kolor przeciwnika} forsujący, 4 karty w drugim starszym
+			{– nowy kolor na 3} naturalny, forsujący
+			{– kolor przeciwnika} pytanie o zatrzymanie, bez czwórki w drugim starszym
+			{– 3BA} do gry, zatrzymanie
+		{po wejściu 3!c}
+			{– kontra} negatywna
+			{– 4!c} oba kolory starsze
+			{– 4!d / 4!h} transfery na 4!h / 4!s
+		{po wejściu 3!d i wyżej}
+			{– kontra} negatywna
+			{– 4!d (po 3!d)} oba kolory starsze
+			{– 4!h / 4!s} naturalne
+	{otwarcia sztuczne na poziomie 2: 2!d / 2!h / 2!s / 2BA}
+		{po kontrze}
+			{– 2!h / 2!s / 2BA} wszystko jak bez kontry
+			{– 2!d: pas} propozycja gry w kara
+			{– 2!d: rekontra} pokaż swój kolor
+			{– 2!d: 2!h / 2!s} własny kolor
+			{– 2!d: pozostałe odzywki} jak bez kontry
+		{po wejściu}
+			{– kontra} karna (po każdym z tych otwarć)
+			{– 2!d: 2!s (po 2!h), 3!h (po 2!s)} do koloru partnera
+			{– 2!d: 3!d (po 3!c)} pokaż swój starszy
+			{– 2!d: 3!s, 4!h, 4!s} własny kolor
+			{– 2!h/2!s: najtańszy wolny młodszy (3!c; po 3!c 3!d; po 3!d 4!c)} do koloru partnera
+			{– 2!h/2!s: kolor starszy przeciwnika (np. 2!h – 2!s – 3!s)} pytanie o młodszy kolor
+			{– 2!h/2!s: kolor młodszy przeciwnika (4!c / 4!d)} cue bid z fitem w kolorze otwarcia
+			{– 2!h: 3!s po 3!d} własny kolor
+			{– pozostałe odzywki} jak bez wejścia
+	{otwarcie 2!c (naturalne)}
+		{po kontrze}
+			{– wszystkie odzywki} jak bez kontry
+		{po wejściu}
+			{– kontra} negatywna do wysokości 4!d
+			{– nowy kolor na 2} naturalny, nieforsujący
+			{– 2BA} naturalne
+			{– nowy kolor na 3} forsujący
+			{– 3!c} fit, konkurencyjnie, nieforsujące
+			{– kolor przeciwnika} GF, pytanie o zatrzymanie
+	{otwarcia od 3!c wzwyż}
+		{po kontrze}
+			{– 3BA: pas} akceptacja kontraktu
+			{– pozostałe} jak bez kontry
+		{po wejściu}
+			{– kontra} karna
+			{– podniesienie} przedłużenie bloku lub do gry
+			{– nowy kolor na 3} 16+, 5+, forsujący
+			{– 3BA} do gry, zatrzymanie
+	{dalsza licytacja}
+		{1!c – pas lub 1!d, wchodzi przeciwnik: otwierający licytuje, jakby 1!c nie było}
+			{– kontra} 15+ z treflami i drugim starszym albo objaśniająca 18+
+			{– kolor na 1} 18+, 5 kart
+			{– 1BA} 18-20
+			{– 2!c} naturalne, nie oznacza silnego trefla
+			{– inny kolor na 2} 18+, naturalny
+			{– kolor przeciwnika} 18+, 5-5 z drugim starszym
+			{– 2BA} 21-23
+		{1!c – 1!h/1!s, wejście poniżej 2 w kolor odpowiedzi}
+			{– pas} 12-14, bez trzech kart w kolorze partnera
+			{– kontra} 3 karty w kolorze partnera, 12-17; po wejściu 2!d także 18+ z fitem 3+ (zamiast odwrotki)
+			{– 1BA} 12-14, dobre zatrzymanie
+			{– 2!c} 12-17, naturalne
+			{– 2!d} odwrotka (także gdy przeciwnik dał kontrę)
+			{– 2 w kolor partnera} 12-14, 4 karty
+			{– 2BA} 18+, naturalne
+			{– 3!c} forsujące po wejściu na wysokości 2; po wejściu na 1: 18+, naturalne
+			{– kolor przeciwnika do 3!h} 18+, bez fitu, pytanie o zatrzymanie
+			{– kolor przeciwnika od 3!s} splinter, fit 4 karty
+		{1!c – 1!h/1!s, wejście powyżej 2 w kolor odpowiedzi}
+			{– kontra} silny trefl, z fitem lub bez
+			{– 2BA} 18+, naturalne
+			{– 3!c} forsujące
+			{– kolor przeciwnika od 3!s} splinter, fit 4 karty
+		{1!d/1!h/1!s – 1 w kolor, gdy przeciwnik interweniuje przed otwierającym}
+			{– kontra} dokładnie 3 karty w kolorze partnera, ręka ofensywna, niekoniecznie nadwyżka
+			{– pas z silnymi atutami przeciwnika} czekamy, aż partner wznowi kontrą
+			{– rekontra} 3 karty w kolorze partnera
+			{– podniesienie koloru partnera} 4 karty
+		{otwarcie 1 w kolor, wejście i dwa pasy: otwierający wznawia}
+			{– kontra} krótkość (najwyżej dubleton) w kolorze przeciwnika; obiecuje nadwyżkę tylko, gdy wejście jest wyższe niż 2 w nasz kolor
+		{gdy nasz kolor jest uzgodniony}
+			{– 3 w nasz kolor} konkurencyjnie, nie inwit
+			{– nowy kolor} próba dogranej
+			{– kontra} karna; wyjątek: próba dogranej, gdy przeciwnik wszedł bezpośrednio pod 3 w nasz kolor i nie ma miejsca na inną próbę
+			{– do jakiej wysokości} tyle lew, ile mamy łącznie atutów: 8 atutów – poziom 2, 9 – poziom 3, 10 – poziom 4; ze słabą ręką blokujemy tak samo
+		{gdy jesteśmy w GF, a przeciwnik wchodzi}
+			{– pas} forsujący, ręka ofensywna, zachęta do dalszej licytacji
+			{– kontra} ręka obronna, sugestia gry z kontrą
+			{– odzywka bezpośrednio} brak zainteresowania kontrą
+		{gdy przeciwnik kontruje naszą sztuczną odzywkę (Stayman, transfer, relay, checkback…)}
+			{– pas} bez trzymania w skontrowanym kolorze (po transferze: bez fitu)
+			{– rekontra} trzymanie w skontrowanym kolorze lub „to mój kolor”, propozycja gry
+			{– pozostałe odzywki} jak bez kontry
+		{gdy przeciwnik wchodzi nad naszą sztuczną odzywkę}
+			{– pas} brak sensownej odzywki
+			{– kontra} karna
+			{– pozostałe odzywki} systemowe bez zmian, jeśli są możliwe
+		{kiedy jeszcze nasza kontra jest karna}
+			{– ktoś z nas pokazał BA lub ograniczył rękę} np. powtórzenie koloru, podniesienie, otwarcie blokujące
+			{– partner spasował} karna
+			{– wejście powyżej 4!d po otwarciu 1 w kolor} wyżej kontra negatywna już nie obowiązuje
+			{– wcześniejsza nasza kontra/rekontra była karna} każda następna też
+		{gdy przeciwnik daje sztuczną odzywkę w dalszej licytacji (cue bid, transfer, pytanie, odpowiedź)}
+			{– kontra} wistowa, dobry kolor
 {dwustronna przed pasem partnera}
 	(1c) odzywki od 2!c wzwyż jak nasze otwarcia (jakby przeciwnik nie otworzył)
 		p 11-
@@ -1676,10 +1862,19 @@ end
 		5nt 2 wartości + dama atu + 1 boczny król
 		6c 2 wartości + dama atu + 2 boczne króle
 		6d 2 wartości + dama atu + 3 boczne króle
-		(x) ROPI
-			xx 0 lub 3
-			pass 1 lub 4
-			{kolejne odzywki} kolejne stopnie jak bez kontry (2 bez damy, 2 z damą…)
-		({wejście przeciwnika na 5 w kolor}) DEPO
-			x parzysta liczba wartości (0, 2, 4)
-			pass nieparzysta liczba wartości (1, 3)
+		(x)
+			xx grajmy 4BA z rekontrą
+			{pozostałe odzywki} jak bez kontry
+		({wejście przeciwnika na 5 w kolor}) DOPI
+			x 0 wartości
+			pass 1 wartość
+			{najbliższa odzywka} 2 wartości
+			{druga odzywka} 3 wartości
+			{trzecia odzywka} 4 wartości
+	{gdy przeciwnik kontruje odpowiedź na Blackwooda}
+		{– rekontra} karna
+		{– pozostałe odzywki} jak bez kontry
+	{gdy przeciwnik kontruje nasz cue bid}
+		{– pas} boję się oddania dwóch lew w tym kolorze
+		{– rekontra} as lub renons w tym kolorze
+		{– inny cue bid} nie boję się oddania dwóch lew w tym kolorze
