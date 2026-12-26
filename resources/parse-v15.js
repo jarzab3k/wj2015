@@ -823,6 +823,8 @@ function display(node, HTML_title=true, do_topmenu=true) {
 				topmenu.appendChild(topmenu_node);
 				no++;
 			}
+						content.appendChild(a);
+		}
 		for (let subnode of node.children) {
 			dfs(subnode, depth + 1);
 		}
